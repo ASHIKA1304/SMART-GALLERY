@@ -1,0 +1,43 @@
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Node / Vite frontend
+frontend/node_modules/
+frontend/dist/
+node_modules/
+dist/
+npm-debug.log*
+
+# Runtime generated database, uploads, thumbnails & FAISS index
+data/
+
+# Environment & secrets
+.env
+.env.*
+*.local
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Paper revision working files & exports (remove lines below if you want them tracked)
+extracted_figures/
+preview_pages/
+build_revised_paper.py
+dump_lines.py
+export_doc.py
+export_pdf.py
+inspect_pdf.py
+lines_dump.txt
+original_backup.pdf
+pdf_structure.json
+render_preview.py
+summarize_layout.py
+verify_paper.py
+Smart_Gallery_Revised_IEEE.*
